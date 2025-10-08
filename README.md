@@ -421,3 +421,5 @@ In Portuguese initially by Hanelore.
 </p>
 
 - Refactor the parser to use a proper state machine instead of regex
+
+- Remove the unused parameter that was left from an old refactor
