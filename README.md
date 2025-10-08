@@ -419,3 +419,5 @@ In Portuguese initially by Hanelore.
   <img src="https://github.com/itprojects/InboxPager/raw/master/fastlane/metadata/android/en-US/images/phoneScreenshots/encryption.png" width="250"/>
   <img src="https://github.com/itprojects/InboxPager/raw/master/fastlane/metadata/android/en-US/images/phoneScreenshots/verification.png" width="250"/>
 </p>
+
+- Refactor the parser to use a proper state machine instead of regex
