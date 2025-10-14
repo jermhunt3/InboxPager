@@ -425,3 +425,5 @@ In Portuguese initially by Hanelore.
 - Remove the unused parameter that was left from an old refactor
 
 - Update the license file and add the new third-party notices
+
+- Refactor the client to use async context manager for the session
