@@ -6,3 +6,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Add a comment explaining why we disable the linter on this line
+
+# Remove the temporary debug endpoint before the release

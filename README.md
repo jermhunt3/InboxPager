@@ -431,3 +431,5 @@ In Portuguese initially by Hanelore.
 - Update the API docs with the new query parameters and examples
 
 - Refactor config loading into a separate module for better testability
+
+- Support optional config file path via env var for easier deployment
