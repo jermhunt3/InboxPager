@@ -4,3 +4,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Add a comment explaining why we disable the linter on this line

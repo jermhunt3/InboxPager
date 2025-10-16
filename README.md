@@ -429,3 +429,5 @@ In Portuguese initially by Hanelore.
 - Refactor the client to use async context manager for the session
 
 - Update the API docs with the new query parameters and examples
+
+- Refactor config loading into a separate module for better testability
