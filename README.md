@@ -427,3 +427,5 @@ In Portuguese initially by Hanelore.
 - Update the license file and add the new third-party notices
 
 - Refactor the client to use async context manager for the session
+
+- Update the API docs with the new query parameters and examples

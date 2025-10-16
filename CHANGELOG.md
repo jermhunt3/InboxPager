@@ -107,3 +107,5 @@ PGP/MIME enhanced sign-check. Updated license text button.
 ### 2.0 (2017-01-01)
 
 PGP/MIME, hostname checks.
+## 2025-10-16
+- Remove the feature flag now that the feature is fully rolled out
