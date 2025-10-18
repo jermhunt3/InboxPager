@@ -6,3 +6,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Adjust the queue size to prevent drops under burst traffic

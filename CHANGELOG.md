@@ -109,3 +109,6 @@ PGP/MIME enhanced sign-check. Updated license text button.
 PGP/MIME, hostname checks.
 ## 2025-10-16
 - Remove the feature flag now that the feature is fully rolled out
+
+## 2025-10-18
+- Support optional config file path via env var for easier deployment

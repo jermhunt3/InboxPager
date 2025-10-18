@@ -433,3 +433,5 @@ In Portuguese initially by Hanelore.
 - Refactor config loading into a separate module for better testability
 
 - Support optional config file path via env var for easier deployment
+
+- Bump the CI image to use the latest stable runner version
