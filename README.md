@@ -437,3 +437,5 @@ In Portuguese initially by Hanelore.
 - Bump the CI image to use the latest stable runner version
 
 - Add validation for the config schema before applying settings
+
+- Remove redundant check that was already covered by the validator

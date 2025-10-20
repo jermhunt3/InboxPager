@@ -8,3 +8,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Remove the temporary debug endpoint before the release
+
+# Simplify the config merge logic so overrides are predictable
