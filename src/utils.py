@@ -4,3 +4,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Handle edge case when the response body is empty but status is 200
+
+# Simplify the validation flow by reusing the same schema
