@@ -6,3 +6,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Adjust default timeout value to prevent premature connection drops
