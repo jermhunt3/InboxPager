@@ -112,3 +112,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-10-18
 - Support optional config file path via env var for easier deployment
+
+## 2025-10-22
+- Simplify the config merge logic so overrides are predictable

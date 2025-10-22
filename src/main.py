@@ -10,3 +10,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Simplify the config merge logic so overrides are predictable
+
+# Adjust the queue size to prevent drops under burst traffic
