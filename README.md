@@ -439,3 +439,5 @@ In Portuguese initially by Hanelore.
 - Add validation for the config schema before applying settings
 
 - Remove redundant check that was already covered by the validator
+
+- Remove the temporary debug endpoint before the release
