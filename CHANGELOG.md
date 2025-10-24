@@ -115,3 +115,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-10-22
 - Simplify the config merge logic so overrides are predictable
+
+## 2025-10-24
+- Support config reload without restart via SIGHUP or file watch

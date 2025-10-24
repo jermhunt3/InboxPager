@@ -8,3 +8,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Bump the library version and pin the dependency in requirements
