@@ -12,3 +12,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Fix bug where the parser would hang on malformed input

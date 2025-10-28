@@ -8,3 +8,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Remove redundant check that was already covered by the validator
