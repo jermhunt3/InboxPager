@@ -441,3 +441,5 @@ In Portuguese initially by Hanelore.
 - Remove redundant check that was already covered by the validator
 
 - Remove the temporary debug endpoint before the release
+
+- Improve test coverage for the helpers module to above 90%
