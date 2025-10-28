@@ -10,3 +10,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Refactor utils to use a single source of truth for default values
+
+# Bump the library version and pin the dependency in requirements
