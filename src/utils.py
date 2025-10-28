@@ -8,3 +8,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Refactor utils to use a single source of truth for default values
