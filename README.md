@@ -443,3 +443,5 @@ In Portuguese initially by Hanelore.
 - Remove the temporary debug endpoint before the release
 
 - Improve test coverage for the helpers module to above 90%
+
+- Adjust log level for noisy messages that were filling the logs
