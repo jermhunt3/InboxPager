@@ -118,3 +118,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-10-24
 - Support config reload without restart via SIGHUP or file watch
+
+## 2025-10-30
+- Handle the partial write case and retry the remaining bytes
