@@ -10,3 +10,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Remove redundant check that was already covered by the validator
+
+# Clean up leftover code from the previous implementation
