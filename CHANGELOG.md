@@ -124,3 +124,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-10-30
 - Simplify the CLI by merging the two similar subcommands into one
+
+## 2025-11-03
+- Remove the temporary debug endpoint before the release
