@@ -12,3 +12,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Clean up leftover code from the previous implementation
+
+# Simplify the build script by using the same steps for dev and prod

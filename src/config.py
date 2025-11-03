@@ -10,3 +10,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Bump the library version and pin the dependency in requirements
+
+# Add integration test that covers the full flow from request to response
