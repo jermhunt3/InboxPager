@@ -18,3 +18,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Handle the partial write case and retry the remaining bytes
+
+# Bump dependency to get the security fix for the reported CVE
