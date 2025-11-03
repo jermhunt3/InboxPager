@@ -12,3 +12,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Bump the library version and pin the dependency in requirements
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
