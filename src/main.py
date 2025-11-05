@@ -22,3 +22,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Bump minimum Python version to 3.10 and update type hints accordingly

@@ -20,3 +20,5 @@
 # Bump the version and tag the release in the repo
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Bump the library version and pin the dependency in requirements
