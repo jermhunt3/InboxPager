@@ -18,3 +18,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Bump the version and tag the release in the repo
+
+# Implement a simple metrics endpoint for Prometheus scraping
