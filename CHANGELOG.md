@@ -127,3 +127,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-11-03
 - Remove the temporary debug endpoint before the release
+
+## 2025-11-05
+- Remove obsolete workaround now that the upstream bug is fixed
