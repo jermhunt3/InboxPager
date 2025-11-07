@@ -447,3 +447,5 @@ In Portuguese initially by Hanelore.
 - Adjust log level for noisy messages that were filling the logs
 
 - Handle the case when the external service returns an empty list
+
+- Improve test coverage for the helpers module to above 90%
