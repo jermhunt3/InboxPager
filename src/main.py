@@ -24,3 +24,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Fix race condition in the cache that could return stale data under load

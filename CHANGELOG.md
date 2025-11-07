@@ -130,3 +130,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-11-05
 - Remove obsolete workaround now that the upstream bug is fixed
+
+## 2025-11-07
+- Support optional config file path via env var for easier deployment
