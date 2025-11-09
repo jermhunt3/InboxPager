@@ -133,3 +133,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-11-07
 - Support optional config file path via env var for easier deployment
+
+## 2025-11-09
+- Update the deployment docs with the new environment variables
