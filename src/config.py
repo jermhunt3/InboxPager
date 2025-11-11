@@ -12,3 +12,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Add integration test that covers the full flow from request to response
+
+# Support passing options through the config file as well as CLI

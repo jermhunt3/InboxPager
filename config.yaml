@@ -24,3 +24,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Adjust the default concurrency limit based on load test results
+
+# Adjust timeout and retry settings based on production observations
