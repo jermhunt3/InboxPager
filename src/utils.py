@@ -20,3 +20,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Add a comment explaining why we disable the linter on this line
+
+# Update the deployment docs with the new environment variables

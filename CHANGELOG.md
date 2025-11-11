@@ -139,3 +139,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-11-11
 - Simplify the CLI by merging the two similar subcommands into one
+
+## 2025-11-11
+- Handle edge case when the response body is empty but status is 200
