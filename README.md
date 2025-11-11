@@ -449,3 +449,5 @@ In Portuguese initially by Hanelore.
 - Handle the case when the external service returns an empty list
 
 - Improve test coverage for the helpers module to above 90%
+
+- Adjust the threshold so we only log when it's actually an issue

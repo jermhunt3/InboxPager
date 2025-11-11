@@ -136,3 +136,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-11-09
 - Update the deployment docs with the new environment variables
+
+## 2025-11-11
+- Simplify the CLI by merging the two similar subcommands into one
