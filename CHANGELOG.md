@@ -142,3 +142,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-11-11
 - Handle edge case when the response body is empty but status is 200
+
+## 2025-11-13
+- Fix race condition in the cache that could return stale data under load
