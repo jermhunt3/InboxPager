@@ -451,3 +451,5 @@ In Portuguese initially by Hanelore.
 - Improve test coverage for the helpers module to above 90%
 
 - Adjust the threshold so we only log when it's actually an issue
+
+- Bump the tool version and update the pre-commit hook config

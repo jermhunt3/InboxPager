@@ -22,3 +22,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Update the deployment docs with the new environment variables
+
+# Support passing options through the config file as well as CLI
