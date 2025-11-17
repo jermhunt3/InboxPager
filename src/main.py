@@ -30,3 +30,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Fix the test that was flaky due to reliance on system time
+
+# Handle the redirect response and follow it to get the final resource

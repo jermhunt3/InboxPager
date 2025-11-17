@@ -30,3 +30,5 @@
 # Improve the setup script to check for required tools before running
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Handle the case when the config file exists but is not readable
