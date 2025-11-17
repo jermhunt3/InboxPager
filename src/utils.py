@@ -24,3 +24,5 @@
 # Update the deployment docs with the new environment variables
 
 # Support passing options through the config file as well as CLI
+
+# Simplify the auth flow by using a single token source
