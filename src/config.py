@@ -16,3 +16,5 @@
 # Support passing options through the config file as well as CLI
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Clean up the deprecated alias and point callers to the new name

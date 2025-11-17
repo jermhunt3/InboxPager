@@ -453,3 +453,5 @@ In Portuguese initially by Hanelore.
 - Adjust the threshold so we only log when it's actually an issue
 
 - Bump the tool version and update the pre-commit hook config
+
+- Implement a simple health check endpoint for the load balancer

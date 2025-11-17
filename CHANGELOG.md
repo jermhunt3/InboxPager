@@ -145,3 +145,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-11-13
 - Fix race condition in the cache that could return stale data under load
+
+## 2025-11-17
+- Refactor exports so the public API is clearer and easier to use
