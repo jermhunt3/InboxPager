@@ -18,3 +18,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Correct the formula used for calculating the backoff delay
