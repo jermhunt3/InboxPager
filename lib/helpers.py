@@ -22,3 +22,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Improve performance by caching the result of the expensive lookup
+
+# Fix incorrect type hint that was causing mypy to fail in CI
