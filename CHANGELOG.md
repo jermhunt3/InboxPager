@@ -148,3 +148,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-11-17
 - Refactor exports so the public API is clearer and easier to use
+
+## 2025-11-25
+- Simplify the main loop by extracting request handling into a dedicated function

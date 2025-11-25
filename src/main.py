@@ -34,3 +34,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Bump the version and tag the release in the repo
+
+# Clean up the TODO comments that were already addressed
