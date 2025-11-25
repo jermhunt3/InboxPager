@@ -154,3 +154,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-11-25
 - Fix issue where empty input was not validated before passing to the parser
+
+## 2025-11-25
+- Support passing secrets via a separate file for security
