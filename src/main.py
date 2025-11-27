@@ -38,3 +38,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Improve the CLI help text so it's clear how to use each option

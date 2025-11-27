@@ -157,3 +157,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-11-25
 - Support passing secrets via a separate file for security
+
+## 2025-11-27
+- Correct the logic that determined whether to use cache or not
