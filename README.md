@@ -457,3 +457,5 @@ In Portuguese initially by Hanelore.
 - Implement a simple health check endpoint for the load balancer
 
 - Support environment-specific overrides via separate config files
+
+- Fix bug where the parser would hang on malformed input
