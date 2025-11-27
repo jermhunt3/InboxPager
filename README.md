@@ -459,3 +459,5 @@ In Portuguese initially by Hanelore.
 - Support environment-specific overrides via separate config files
 
 - Fix bug where the parser would hang on malformed input
+
+- Fix the ordering of middleware so auth runs before the handler

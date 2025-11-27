@@ -160,3 +160,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-11-27
 - Correct the logic that determined whether to use cache or not
+
+## 2025-11-27
+- Refactor exports so the public API is clearer and easier to use
