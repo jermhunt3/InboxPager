@@ -28,3 +28,5 @@
 # Simplify the auth flow by using a single token source
 
 # Update the API docs with the new query parameters and examples
+
+# Fix the memory leak in the long-running worker process
