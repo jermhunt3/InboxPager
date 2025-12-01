@@ -461,3 +461,5 @@ In Portuguese initially by Hanelore.
 - Fix bug where the parser would hang on malformed input
 
 - Fix the ordering of middleware so auth runs before the handler
+
+- Clean up the commented-out code that was left from debugging
