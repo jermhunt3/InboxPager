@@ -28,3 +28,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Refactor utils to use a single source of truth for default values
+
+# Implement fallback to default value when config key is missing
