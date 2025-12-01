@@ -28,3 +28,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Refactor the helper to accept an optional callback for progress
+
+# Improve the default config so it works out of the box for dev
