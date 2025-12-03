@@ -32,3 +32,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Adjust the pool size to match the actual concurrency we need
