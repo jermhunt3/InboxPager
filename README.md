@@ -465,3 +465,5 @@ In Portuguese initially by Hanelore.
 - Clean up the commented-out code that was left from debugging
 
 - Refactor error handling to use a custom exception hierarchy
+
+- Support config reload without restart via SIGHUP or file watch

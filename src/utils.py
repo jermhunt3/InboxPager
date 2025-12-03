@@ -30,3 +30,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Fix the memory leak in the long-running worker process
+
+# Clean up unused imports and fix formatting to match the project style guide
