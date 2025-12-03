@@ -467,3 +467,5 @@ In Portuguese initially by Hanelore.
 - Refactor error handling to use a custom exception hierarchy
 
 - Support config reload without restart via SIGHUP or file watch
+
+- Improve test coverage for the helpers module to above 90%
