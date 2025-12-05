@@ -163,3 +163,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-11-27
 - Refactor exports so the public API is clearer and easier to use
+
+## 2025-12-05
+- Remove obsolete workaround now that the upstream bug is fixed
