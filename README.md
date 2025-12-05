@@ -471,3 +471,5 @@ In Portuguese initially by Hanelore.
 - Improve test coverage for the helpers module to above 90%
 
 - Handle edge case when the response body is empty but status is 200
+
+- Adjust the threshold so we only log when it's actually an issue
