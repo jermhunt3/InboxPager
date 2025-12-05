@@ -469,3 +469,5 @@ In Portuguese initially by Hanelore.
 - Support config reload without restart via SIGHUP or file watch
 
 - Improve test coverage for the helpers module to above 90%
+
+- Handle edge case when the response body is empty but status is 200
