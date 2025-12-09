@@ -166,3 +166,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-12-05
 - Remove obsolete workaround now that the upstream bug is fixed
+
+## 2025-12-09
+- Clean up the commented-out code that was left from debugging
