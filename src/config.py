@@ -32,3 +32,5 @@
 # Implement fallback to default value when config key is missing
 
 # Implement proper backoff with jitter for the retry logic
+
+# Add a smoke test that runs in CI to catch obvious regressions

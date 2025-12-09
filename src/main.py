@@ -44,3 +44,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Add a unit test for the edge case when the list is empty
+
+# Handle the duplicate key case by merging the values instead of failing
