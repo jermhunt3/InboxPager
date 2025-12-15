@@ -30,3 +30,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Improve the default config so it works out of the box for dev
+
+# Adjust the default concurrency limit based on load test results
