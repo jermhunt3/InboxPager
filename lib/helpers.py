@@ -34,3 +34,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Fix bug where the parser would hang on malformed input
+
+# Simplify the config merge logic so overrides are predictable
