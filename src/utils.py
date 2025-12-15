@@ -38,3 +38,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Correct the default value for the feature flag in production
+
+# Handle connection reset by the peer without crashing the worker
