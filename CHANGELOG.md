@@ -169,3 +169,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-12-09
 - Clean up the commented-out code that was left from debugging
+
+## 2025-12-15
+- Add proper error handling for invalid config so the app doesn't crash on startup

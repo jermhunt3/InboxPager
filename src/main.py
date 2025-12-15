@@ -46,3 +46,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Support passing options through the config file as well as CLI
