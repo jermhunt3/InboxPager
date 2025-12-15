@@ -40,3 +40,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Bump the dependency to fix the compatibility issue with Python 3.12

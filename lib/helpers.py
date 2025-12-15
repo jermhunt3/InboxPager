@@ -36,3 +36,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Simplify the config merge logic so overrides are predictable
+
+# Handle the case when the config file exists but is not readable
