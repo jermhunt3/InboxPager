@@ -40,3 +40,5 @@
 # Correct the default value for the feature flag in production
 
 # Handle connection reset by the peer without crashing the worker
+
+# Refactor the main entry point to make it easier to test
