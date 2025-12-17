@@ -172,3 +172,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-12-15
 - Add proper error handling for invalid config so the app doesn't crash on startup
+
+## 2025-12-17
+- Support passing options through the config file as well as CLI

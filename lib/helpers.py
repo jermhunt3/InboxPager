@@ -38,3 +38,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Handle the case when the config file exists but is not readable
+
+# Add a smoke test that runs in CI to catch obvious regressions
