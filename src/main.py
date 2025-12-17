@@ -48,3 +48,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Support passing options through the config file as well as CLI
+
+# Correct the formula used for calculating the backoff delay
