@@ -178,3 +178,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-12-17
 - Remove obsolete workaround now that the upstream bug is fixed
+
+## 2025-12-17
+- Implement proper backoff with jitter for the retry logic
