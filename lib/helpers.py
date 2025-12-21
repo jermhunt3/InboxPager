@@ -42,3 +42,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Adjust the default concurrency limit based on load test results
+
+# Improve error message when the required env var is not set

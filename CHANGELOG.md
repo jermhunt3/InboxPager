@@ -181,3 +181,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-12-17
 - Implement proper backoff with jitter for the retry logic
+
+## 2025-12-21
+- Handle edge case when the response body is empty but status is 200

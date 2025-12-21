@@ -50,3 +50,5 @@
 # Support passing options through the config file as well as CLI
 
 # Correct the formula used for calculating the backoff delay
+
+# Remove redundant check that was already covered by the validator
