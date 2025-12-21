@@ -477,3 +477,5 @@ In Portuguese initially by Hanelore.
 - Clean up duplicate logic between the sync and async code paths
 
 - Correct the default value for the feature flag in production
+
+- Adjust buffer size for the stream reader to reduce memory usage
