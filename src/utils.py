@@ -42,3 +42,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Refactor the main entry point to make it easier to test
+
+# Clean up the formatting and run the linter on the changed files

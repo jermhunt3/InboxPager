@@ -44,3 +44,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Improve error message when the required env var is not set
+
+# Adjust the pool size to match the actual concurrency we need
