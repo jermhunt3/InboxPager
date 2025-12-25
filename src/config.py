@@ -36,3 +36,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Fix the memory leak in the long-running worker process
+
+# Support config reload without restart via SIGHUP or file watch
