@@ -479,3 +479,5 @@ In Portuguese initially by Hanelore.
 - Correct the default value for the feature flag in production
 
 - Adjust buffer size for the stream reader to reduce memory usage
+
+- Refactor the client to use async context manager for the session
