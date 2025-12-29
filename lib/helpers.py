@@ -46,3 +46,5 @@
 # Improve error message when the required env var is not set
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Remove obsolete workaround now that the upstream bug is fixed
