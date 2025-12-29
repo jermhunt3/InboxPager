@@ -481,3 +481,5 @@ In Portuguese initially by Hanelore.
 - Adjust buffer size for the stream reader to reduce memory usage
 
 - Refactor the client to use async context manager for the session
+
+- Adjust the threshold so we only log when it's actually an issue
