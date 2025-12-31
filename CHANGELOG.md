@@ -184,3 +184,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-12-21
 - Handle edge case when the response body is empty but status is 200
+
+## 2025-12-31
+- Handle the partial write case and retry the remaining bytes
