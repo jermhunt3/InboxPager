@@ -187,3 +187,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-12-31
 - Handle the partial write case and retry the remaining bytes
+
+## 2025-12-31
+- Simplify the main loop by extracting request handling into a dedicated function
