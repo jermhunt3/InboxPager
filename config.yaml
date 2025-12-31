@@ -50,3 +50,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Simplify the config merge logic so overrides are predictable

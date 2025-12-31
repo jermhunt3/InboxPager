@@ -483,3 +483,5 @@ In Portuguese initially by Hanelore.
 - Refactor the client to use async context manager for the session
 
 - Adjust the threshold so we only log when it's actually an issue
+
+- Clean up unused imports and fix formatting to match the project style guide
