@@ -190,3 +190,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-12-31
 - Simplify the main loop by extracting request handling into a dedicated function
+
+## 2025-12-31
+- Simplify the config validation by using a declarative schema
