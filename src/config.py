@@ -38,3 +38,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Correct the docstring to match the actual behavior of the function

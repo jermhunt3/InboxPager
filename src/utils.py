@@ -48,3 +48,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Support custom headers in the client for API key or auth tokens
+
+# Update the API docs with the new query parameters and examples

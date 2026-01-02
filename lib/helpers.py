@@ -52,3 +52,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Simplify the config validation by using a declarative schema
