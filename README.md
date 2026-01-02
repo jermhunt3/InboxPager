@@ -485,3 +485,5 @@ In Portuguese initially by Hanelore.
 - Adjust the threshold so we only log when it's actually an issue
 
 - Clean up unused imports and fix formatting to match the project style guide
+
+- Bump the version and tag the release in the repo

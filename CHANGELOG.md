@@ -193,3 +193,6 @@ PGP/MIME, hostname checks.
 
 ## 2025-12-31
 - Simplify the config validation by using a declarative schema
+
+## 2026-01-02
+- Bump version to 1.2.0 and add changelog entry for the new features
