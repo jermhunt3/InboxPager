@@ -487,3 +487,5 @@ In Portuguese initially by Hanelore.
 - Clean up unused imports and fix formatting to match the project style guide
 
 - Bump the version and tag the release in the repo
+
+- Add integration tests for the new export endpoint

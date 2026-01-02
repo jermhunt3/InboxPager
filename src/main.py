@@ -56,3 +56,5 @@
 # Support passing options through the config file as well as CLI
 
 # Support custom headers in the client for API key or auth tokens
+
+# Implement proper backoff with jitter for the retry logic

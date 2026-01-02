@@ -52,3 +52,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Simplify the config merge logic so overrides are predictable
+
+# Update the example config with all available options and comments
