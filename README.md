@@ -489,3 +489,5 @@ In Portuguese initially by Hanelore.
 - Bump the version and tag the release in the repo
 
 - Add integration tests for the new export endpoint
+
+- Clean up the deprecated alias and point callers to the new name
