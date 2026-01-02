@@ -58,3 +58,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Implement proper backoff with jitter for the retry logic
+
+# Improve error message when the required env var is not set
