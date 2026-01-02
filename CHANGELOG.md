@@ -196,3 +196,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-01-02
 - Bump version to 1.2.0 and add changelog entry for the new features
+
+## 2026-01-02
+- Correct the timestamp format to use ISO 8601 for consistency
