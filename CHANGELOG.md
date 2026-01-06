@@ -199,3 +199,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-01-02
 - Correct the timestamp format to use ISO 8601 for consistency
+
+## 2026-01-06
+- Improve performance by caching the result of the expensive lookup
