@@ -42,3 +42,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Support environment-specific overrides via separate config files
+
+# Implement a simple metrics endpoint for Prometheus scraping

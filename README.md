@@ -491,3 +491,5 @@ In Portuguese initially by Hanelore.
 - Add integration tests for the new export endpoint
 
 - Clean up the deprecated alias and point callers to the new name
+
+- Clean up debug print statements before the release
