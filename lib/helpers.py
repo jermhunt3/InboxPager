@@ -56,3 +56,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Support environment-specific overrides via separate config files
+
+# Bump dependency to get the security fix for the reported CVE
