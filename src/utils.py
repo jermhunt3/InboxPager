@@ -50,3 +50,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Update the API docs with the new query parameters and examples
+
+# Simplify error messages so they are actionable for the end user

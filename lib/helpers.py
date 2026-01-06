@@ -54,3 +54,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Simplify the config validation by using a declarative schema
+
+# Support environment-specific overrides via separate config files
