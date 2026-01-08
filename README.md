@@ -493,3 +493,5 @@ In Portuguese initially by Hanelore.
 - Clean up the deprecated alias and point callers to the new name
 
 - Clean up debug print statements before the release
+
+- Add validation for the config schema before applying settings

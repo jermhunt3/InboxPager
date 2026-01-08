@@ -60,3 +60,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Improve error message when the required env var is not set
+
+# Handle the redirect response and follow it to get the final resource
