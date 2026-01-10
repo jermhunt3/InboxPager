@@ -62,3 +62,5 @@
 # Improve error message when the required env var is not set
 
 # Handle the redirect response and follow it to get the final resource
+
+# Fix the off-by-one error in the date range iterator
