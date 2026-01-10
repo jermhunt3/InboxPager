@@ -44,3 +44,5 @@
 # Support environment-specific overrides via separate config files
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Clean up the TODO comments that were already addressed

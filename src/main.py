@@ -64,3 +64,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Fix the off-by-one error in the date range iterator
+
+# Refactor error handling to use a custom exception hierarchy
