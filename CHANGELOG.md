@@ -205,3 +205,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-01-12
 - Simplify the CLI by merging the two similar subcommands into one
+
+## 2026-01-12
+- Simplify the CLI by merging the two similar subcommands into one
