@@ -66,3 +66,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Refactor the client to use async context manager for the session
