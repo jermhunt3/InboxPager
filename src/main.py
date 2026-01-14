@@ -68,3 +68,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Refactor the client to use async context manager for the session
+
+# Remove hardcoded credentials and move to env-based configuration
