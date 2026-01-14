@@ -211,3 +211,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-01-12
 - Support both YAML and JSON config formats for flexibility
+
+## 2026-01-14
+- Simplify the config validation by using a declarative schema

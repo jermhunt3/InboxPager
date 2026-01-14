@@ -495,3 +495,5 @@ In Portuguese initially by Hanelore.
 - Clean up debug print statements before the release
 
 - Add validation for the config schema before applying settings
+
+- Simplify error messages so they are actionable for the end user
