@@ -56,3 +56,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Refactor config loading into a separate module for better testability
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
