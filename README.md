@@ -497,3 +497,5 @@ In Portuguese initially by Hanelore.
 - Add validation for the config schema before applying settings
 
 - Simplify error messages so they are actionable for the end user
+
+- Simplify the auth flow by using a single token source
