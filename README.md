@@ -499,3 +499,5 @@ In Portuguese initially by Hanelore.
 - Simplify error messages so they are actionable for the end user
 
 - Simplify the auth flow by using a single token source
+
+- Bump the CI image to use the latest stable runner version
