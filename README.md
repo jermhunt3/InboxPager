@@ -501,3 +501,5 @@ In Portuguese initially by Hanelore.
 - Simplify the auth flow by using a single token source
 
 - Bump the CI image to use the latest stable runner version
+
+- Refactor config loading into a separate module for better testability
