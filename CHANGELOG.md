@@ -214,3 +214,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-01-14
 - Simplify the config validation by using a declarative schema
+
+## 2026-01-26
+- Refactor the client to use async context manager for the session

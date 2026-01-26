@@ -70,3 +70,5 @@
 # Refactor the client to use async context manager for the session
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Simplify the dependency injection so it's easier to mock in tests
