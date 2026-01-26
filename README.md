@@ -503,3 +503,5 @@ In Portuguese initially by Hanelore.
 - Bump the CI image to use the latest stable runner version
 
 - Refactor config loading into a separate module for better testability
+
+- Bump the library version and pin the dependency in requirements

@@ -66,3 +66,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Support custom headers in the client for API key or auth tokens
+
+# Clean up the TODO comments that were already addressed
