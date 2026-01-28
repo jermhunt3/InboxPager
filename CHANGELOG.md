@@ -217,3 +217,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-01-26
 - Refactor the client to use async context manager for the session
+
+## 2026-01-28
+- Remove redundant check that was already covered by the validator

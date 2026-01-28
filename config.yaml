@@ -70,3 +70,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Handle the case when the external service returns an empty list
+
+# Fix the ordering of middleware so auth runs before the handler
