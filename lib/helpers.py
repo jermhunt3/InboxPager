@@ -64,3 +64,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Support loading config from multiple files with later overriding earlier
+
+# Correct the default so it matches what the documentation says
