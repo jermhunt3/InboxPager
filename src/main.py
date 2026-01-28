@@ -72,3 +72,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Add a smoke test that runs in CI to catch obvious regressions
