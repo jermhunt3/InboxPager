@@ -505,3 +505,5 @@ In Portuguese initially by Hanelore.
 - Refactor config loading into a separate module for better testability
 
 - Bump the library version and pin the dependency in requirements
+
+- Remove obsolete workaround now that the upstream bug is fixed
