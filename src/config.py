@@ -54,3 +54,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Update the example config with all available options and comments

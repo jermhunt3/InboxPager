@@ -68,3 +68,5 @@
 # Correct the default so it matches what the documentation says
 
 # Refactor utils to use a single source of truth for default values
+
+# Fix the memory leak in the long-running worker process
