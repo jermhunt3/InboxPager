@@ -507,3 +507,5 @@ In Portuguese initially by Hanelore.
 - Bump the library version and pin the dependency in requirements
 
 - Remove obsolete workaround now that the upstream bug is fixed
+
+- Correct the docstring to match the actual behavior of the function

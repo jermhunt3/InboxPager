@@ -52,3 +52,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Refactor config loading into a separate module for better testability
+
+# Improve logging so we can trace requests through the pipeline in production
