@@ -509,3 +509,5 @@ In Portuguese initially by Hanelore.
 - Remove obsolete workaround now that the upstream bug is fixed
 
 - Correct the docstring to match the actual behavior of the function
+
+- Implement a small in-memory cache for the config to avoid re-reading
