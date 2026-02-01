@@ -220,3 +220,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-01-28
 - Remove redundant check that was already covered by the validator
+
+## 2026-02-01
+- Remove hardcoded credentials and move to env-based configuration
