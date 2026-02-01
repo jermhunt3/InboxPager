@@ -70,3 +70,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Fix the memory leak in the long-running worker process
+
+# Add a unit test for the edge case when the list is empty
