@@ -511,3 +511,5 @@ In Portuguese initially by Hanelore.
 - Correct the docstring to match the actual behavior of the function
 
 - Implement a small in-memory cache for the config to avoid re-reading
+
+- Bump the tool version and update the pre-commit hook config

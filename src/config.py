@@ -56,3 +56,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Update the example config with all available options and comments
+
+# Add a small delay between retries to avoid thundering herd

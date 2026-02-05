@@ -62,3 +62,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Implement request ID propagation for better tracing across services
+
+# Remove the temporary debug endpoint before the release
