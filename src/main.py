@@ -82,3 +82,5 @@
 # Clean up debug print statements before the release
 
 # Bump the tool version and update the pre-commit hook config
+
+# Add validation for the config schema before applying settings

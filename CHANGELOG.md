@@ -223,3 +223,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-02-01
 - Remove hardcoded credentials and move to env-based configuration
+
+## 2026-02-05
+- Simplify the validation flow by reusing the same schema
