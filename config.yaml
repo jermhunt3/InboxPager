@@ -74,3 +74,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Update the example config with all available options and comments
+
+# Clean up duplicate logic between the sync and async code paths
