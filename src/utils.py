@@ -64,3 +64,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Remove the temporary debug endpoint before the release
+
+# Remove hardcoded credentials and move to env-based configuration
