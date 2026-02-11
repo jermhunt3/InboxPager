@@ -513,3 +513,5 @@ In Portuguese initially by Hanelore.
 - Implement a small in-memory cache for the config to avoid re-reading
 
 - Bump the tool version and update the pre-commit hook config
+
+- Update README with installation steps and environment variable documentation
