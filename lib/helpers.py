@@ -72,3 +72,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Add a unit test for the edge case when the list is empty
+
+# Adjust the threshold so we only log when it's actually an issue

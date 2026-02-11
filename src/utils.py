@@ -68,3 +68,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Correct the logic that determined whether to use cache or not
+
+# Handle connection reset by the peer without crashing the worker

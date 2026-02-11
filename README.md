@@ -515,3 +515,5 @@ In Portuguese initially by Hanelore.
 - Bump the tool version and update the pre-commit hook config
 
 - Update README with installation steps and environment variable documentation
+
+- Improve the startup time by lazy-loading the heavy modules
