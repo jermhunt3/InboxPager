@@ -66,3 +66,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Correct the logic that determined whether to use cache or not
