@@ -519,3 +519,5 @@ In Portuguese initially by Hanelore.
 - Improve the startup time by lazy-loading the heavy modules
 
 - Refactor the helper to accept an optional callback for progress
+
+- Correct the docstring to match the actual behavior of the function

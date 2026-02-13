@@ -62,3 +62,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Refactor the parser to use a proper state machine instead of regex
