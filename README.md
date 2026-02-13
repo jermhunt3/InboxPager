@@ -517,3 +517,5 @@ In Portuguese initially by Hanelore.
 - Update README with installation steps and environment variable documentation
 
 - Improve the startup time by lazy-loading the heavy modules
+
+- Refactor the helper to accept an optional callback for progress

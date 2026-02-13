@@ -60,3 +60,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Refactor utils to use a single source of truth for default values
+
+# Remove deprecated CLI flag and update docs to use the new option

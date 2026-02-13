@@ -74,3 +74,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Support custom headers in the client for API key or auth tokens
