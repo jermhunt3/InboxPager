@@ -64,3 +64,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Simplify the build script by using the same steps for dev and prod

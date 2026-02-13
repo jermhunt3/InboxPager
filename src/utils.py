@@ -70,3 +70,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Handle connection reset by the peer without crashing the worker
+
+# Add a small delay between retries to avoid thundering herd
