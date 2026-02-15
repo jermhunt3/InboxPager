@@ -521,3 +521,5 @@ In Portuguese initially by Hanelore.
 - Refactor the helper to accept an optional callback for progress
 
 - Correct the docstring to match the actual behavior of the function
+
+- Adjust the queue size to prevent drops under burst traffic
