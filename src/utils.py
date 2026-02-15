@@ -72,3 +72,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Add a small delay between retries to avoid thundering herd
+
+# Add integration tests for the new export endpoint

@@ -68,3 +68,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
