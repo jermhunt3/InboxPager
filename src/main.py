@@ -84,3 +84,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Add validation for the config schema before applying settings
+
+# Adjust the batch size to reduce memory usage on large inputs
