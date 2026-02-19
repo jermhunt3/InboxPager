@@ -88,3 +88,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Clean up leftover code from the previous implementation
