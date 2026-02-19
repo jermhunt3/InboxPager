@@ -72,3 +72,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Simplify the validation flow by reusing the same schema

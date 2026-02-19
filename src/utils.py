@@ -74,3 +74,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Add integration tests for the new export endpoint
+
+# Simplify the main loop by extracting request handling into a dedicated function

@@ -90,3 +90,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Clean up leftover code from the previous implementation
+
+# Update the example config with all available options and comments
