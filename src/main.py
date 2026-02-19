@@ -86,3 +86,5 @@
 # Add validation for the config schema before applying settings
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Simplify the CLI by merging the two similar subcommands into one
