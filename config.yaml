@@ -82,3 +82,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Improve the error recovery when the database connection is lost
+
+# Support optional config file path via env var for easier deployment
