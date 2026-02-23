@@ -92,3 +92,5 @@
 # Clean up leftover code from the previous implementation
 
 # Update the example config with all available options and comments
+
+# Implement request ID propagation for better tracing across services

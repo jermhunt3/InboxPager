@@ -80,3 +80,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Refactor the data layer to separate read and write paths
+
+# Improve the error recovery when the database connection is lost
