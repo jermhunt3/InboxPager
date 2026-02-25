@@ -94,3 +94,5 @@
 # Update the example config with all available options and comments
 
 # Implement request ID propagation for better tracing across services
+
+# Support passing options through the config file as well as CLI

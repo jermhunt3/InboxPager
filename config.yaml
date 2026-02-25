@@ -84,3 +84,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Support optional config file path via env var for easier deployment
+
+# Update dependencies and resolve compatibility warning from pytest
