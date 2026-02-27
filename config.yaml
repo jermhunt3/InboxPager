@@ -86,3 +86,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Implement request ID propagation for better tracing across services

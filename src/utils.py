@@ -80,3 +80,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Remove the temporary debug endpoint before the release
