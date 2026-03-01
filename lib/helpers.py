@@ -78,3 +78,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Remove the temporary debug endpoint before the release
+
+# Fix race condition in the cache that could return stale data under load
