@@ -80,3 +80,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Handle connection reset by the peer without crashing the worker
+
+# Fix the off-by-one error in the date range iterator

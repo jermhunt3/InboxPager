@@ -92,3 +92,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Support passing options through the config file as well as CLI
+
+# Remove deprecated CLI flag and update docs to use the new option
