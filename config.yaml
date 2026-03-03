@@ -90,3 +90,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Support passing options through the config file as well as CLI

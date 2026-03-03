@@ -226,3 +226,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-02-05
 - Simplify the validation flow by reusing the same schema
+
+## 2026-03-03
+- Implement basic rate limiting to avoid overwhelming the downstream service
