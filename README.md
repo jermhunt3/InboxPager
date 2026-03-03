@@ -529,3 +529,5 @@ In Portuguese initially by Hanelore.
 - Clean up unused imports and fix formatting to match the project style guide
 
 - Adjust the queue size to prevent drops under burst traffic
+
+- Correct the default so it matches what the documentation says

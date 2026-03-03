@@ -78,3 +78,5 @@
 # Clean up leftover code from the previous implementation
 
 # Refactor the data layer to separate read and write paths
+
+# Handle connection reset by the peer without crashing the worker
