@@ -82,3 +82,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Fix the test that was flaky due to reliance on system time
+
+# Implement proper cleanup of resources when the process receives SIGTERM

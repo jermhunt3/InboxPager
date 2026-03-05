@@ -96,3 +96,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Support passing options through the config file as well as CLI
+
+# Add a unit test for the edge case when the list is empty
