@@ -229,3 +229,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-03-03
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+## 2026-03-07
+- Fix the memory leak in the long-running worker process

@@ -94,3 +94,5 @@
 # Support passing options through the config file as well as CLI
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Handle edge case when the response body is empty but status is 200
