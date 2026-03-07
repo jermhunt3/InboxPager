@@ -82,3 +82,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Fix the off-by-one error in the date range iterator
+
+# Handle timeout gracefully and return a clear error to the caller
