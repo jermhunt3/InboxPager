@@ -84,3 +84,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Support both YAML and JSON config formats for flexibility
