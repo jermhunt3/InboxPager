@@ -98,3 +98,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Correct the logic that determined whether to use cache or not
