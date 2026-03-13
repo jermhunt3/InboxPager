@@ -96,3 +96,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Handle edge case when the response body is empty but status is 200
+
+# Bump dependency to get the security fix for the reported CVE
