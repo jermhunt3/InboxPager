@@ -531,3 +531,5 @@ In Portuguese initially by Hanelore.
 - Adjust the queue size to prevent drops under burst traffic
 
 - Correct the default so it matches what the documentation says
+
+- Fix the memory leak in the long-running worker process

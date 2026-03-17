@@ -88,3 +88,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Simplify error messages so they are actionable for the end user
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
