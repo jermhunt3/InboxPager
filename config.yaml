@@ -100,3 +100,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Correct the logic that determined whether to use cache or not
+
+# Clean up unused imports and fix formatting to match the project style guide

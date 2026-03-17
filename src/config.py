@@ -86,3 +86,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Correct typo in the error message shown when validation fails
+
+# Refactor the helper to accept an optional callback for progress
