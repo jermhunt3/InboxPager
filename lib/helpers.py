@@ -90,3 +90,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Remove the deprecated wrapper and use the library API directly
