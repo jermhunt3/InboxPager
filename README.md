@@ -533,3 +533,5 @@ In Portuguese initially by Hanelore.
 - Correct the default so it matches what the documentation says
 
 - Fix the memory leak in the long-running worker process
+
+- Adjust buffer size for the stream reader to reduce memory usage

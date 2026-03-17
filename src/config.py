@@ -88,3 +88,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Refactor the helper to accept an optional callback for progress
+
+# Improve error message when the required env var is not set
