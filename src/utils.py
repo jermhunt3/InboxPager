@@ -92,3 +92,5 @@
 # Correct the default path used when no config file is specified
 
 # Clean up debug print statements before the release
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
