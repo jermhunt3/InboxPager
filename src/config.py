@@ -92,3 +92,5 @@
 # Improve error message when the required env var is not set
 
 # Support environment-specific overrides via separate config files
+
+# Fix the off-by-one error in the date range iterator
