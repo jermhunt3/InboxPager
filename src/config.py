@@ -94,3 +94,5 @@
 # Support environment-specific overrides via separate config files
 
 # Fix the off-by-one error in the date range iterator
+
+# Handle missing optional field in the response without raising
