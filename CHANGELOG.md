@@ -232,3 +232,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-03-07
 - Fix the memory leak in the long-running worker process
+
+## 2026-03-21
+- Handle the duplicate key case by merging the values instead of failing

@@ -96,3 +96,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Handle missing optional field in the response without raising
+
+# Remove the temporary debug endpoint before the release
