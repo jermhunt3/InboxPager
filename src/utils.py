@@ -94,3 +94,5 @@
 # Clean up debug print statements before the release
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Support config reload without restart via SIGHUP or file watch

@@ -539,3 +539,5 @@ In Portuguese initially by Hanelore.
 - Remove the feature flag now that the feature is fully rolled out
 
 - Implement request ID propagation for better tracing across services
+
+- Add integration test that covers the full flow from request to response
