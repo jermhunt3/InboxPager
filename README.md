@@ -541,3 +541,5 @@ In Portuguese initially by Hanelore.
 - Implement request ID propagation for better tracing across services
 
 - Add integration test that covers the full flow from request to response
+
+- Improve test coverage for the helpers module to above 90%

@@ -98,3 +98,5 @@
 # Handle missing optional field in the response without raising
 
 # Remove the temporary debug endpoint before the release
+
+# Clean up the test fixtures and move shared data to a single file
