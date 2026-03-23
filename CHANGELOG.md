@@ -235,3 +235,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-03-21
 - Handle the duplicate key case by merging the values instead of failing
+
+## 2026-03-23
+- Implement retry logic for the API client when the remote returns 5xx
