@@ -94,3 +94,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Improve the default config so it works out of the box for dev
