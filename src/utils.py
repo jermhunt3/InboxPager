@@ -98,3 +98,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Clean up the deprecated alias and point callers to the new name
