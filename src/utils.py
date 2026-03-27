@@ -100,3 +100,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Update README with installation steps and environment variable documentation
