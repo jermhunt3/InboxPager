@@ -543,3 +543,5 @@ In Portuguese initially by Hanelore.
 - Add integration test that covers the full flow from request to response
 
 - Improve test coverage for the helpers module to above 90%
+
+- Refactor the parser to use a proper state machine instead of regex
