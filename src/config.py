@@ -102,3 +102,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Update the changelog with the fixes included in this release
+
+# Fix bug where the parser would hang on malformed input

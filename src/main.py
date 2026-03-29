@@ -104,3 +104,5 @@
 # Support both relative and absolute paths for the config file
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Bump the library version and pin the dependency in requirements
