@@ -106,3 +106,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Bump the library version and pin the dependency in requirements
+
+# Handle the case when the external service returns an empty list

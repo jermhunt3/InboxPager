@@ -238,3 +238,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-03-23
 - Implement retry logic for the API client when the remote returns 5xx
+
+## 2026-03-31
+- Correct the default so it matches what the documentation says
