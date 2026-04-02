@@ -108,3 +108,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Handle the case when the external service returns an empty list
+
+# Clean up leftover code from the previous implementation
