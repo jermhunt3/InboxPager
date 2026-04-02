@@ -104,3 +104,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Refactor utils to use a single source of truth for default values
+
+# Clean up the commented-out code that was left from debugging

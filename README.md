@@ -545,3 +545,5 @@ In Portuguese initially by Hanelore.
 - Improve test coverage for the helpers module to above 90%
 
 - Refactor the parser to use a proper state machine instead of regex
+
+- Fix incorrect type hint that was causing mypy to fail in CI

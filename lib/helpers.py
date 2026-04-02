@@ -98,3 +98,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Remove the temporary debug endpoint before the release
+
+# Handle the case when the external service returns an empty list
