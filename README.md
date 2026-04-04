@@ -547,3 +547,5 @@ In Portuguese initially by Hanelore.
 - Refactor the parser to use a proper state machine instead of regex
 
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+- Simplify the dependency injection so it's easier to mock in tests
