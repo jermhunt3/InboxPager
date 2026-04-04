@@ -108,3 +108,5 @@
 # Handle missing optional field in the response without raising
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Clean up duplicate logic between the sync and async code paths

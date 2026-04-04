@@ -241,3 +241,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-03-31
 - Correct the default so it matches what the documentation says
+
+## 2026-04-04
+- Support passing options through the config file as well as CLI
