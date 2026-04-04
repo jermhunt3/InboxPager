@@ -102,3 +102,5 @@
 # Handle the case when the external service returns an empty list
 
 # Clean up debug print statements before the release
+
+# Improve performance by caching the result of the expensive lookup
