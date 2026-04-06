@@ -108,3 +108,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Simplify the main loop by extracting request handling into a dedicated function
