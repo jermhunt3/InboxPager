@@ -106,3 +106,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Clean up the commented-out code that was left from debugging
+
+# Implement a small in-memory cache for the config to avoid re-reading

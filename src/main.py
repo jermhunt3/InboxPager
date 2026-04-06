@@ -110,3 +110,5 @@
 # Handle the case when the external service returns an empty list
 
 # Clean up leftover code from the previous implementation
+
+# Correct typo in the error message shown when validation fails
