@@ -112,3 +112,5 @@
 # Clean up leftover code from the previous implementation
 
 # Correct typo in the error message shown when validation fails
+
+# Support passing secrets via a separate file for security

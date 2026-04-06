@@ -114,3 +114,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Correct the formula used for calculating the backoff delay

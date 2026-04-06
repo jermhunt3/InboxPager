@@ -112,3 +112,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Simplify the main loop by extracting request handling into a dedicated function
