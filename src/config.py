@@ -110,3 +110,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Adjust the pool size to match the actual concurrency we need

@@ -244,3 +244,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-04-04
 - Support passing options through the config file as well as CLI
+
+## 2026-04-06
+- Improve the default config so it works out of the box for dev
