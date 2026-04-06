@@ -114,3 +114,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Support passing secrets via a separate file for security
+
+# Improve the startup time by lazy-loading the heavy modules
