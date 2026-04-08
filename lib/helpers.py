@@ -108,3 +108,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Correct the default so it matches what the documentation says
+
+# Update the deployment docs with the new environment variables
