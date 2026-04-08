@@ -106,3 +106,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Remove redundant check that was already covered by the validator
+
+# Correct the default so it matches what the documentation says

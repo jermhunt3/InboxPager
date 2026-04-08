@@ -553,3 +553,5 @@ In Portuguese initially by Hanelore.
 - Update documentation to reflect the new API and usage examples
 
 - Correct typo in the error message shown when validation fails
+
+- Adjust default timeout value to prevent premature connection drops
