@@ -110,3 +110,5 @@
 # Correct the default so it matches what the documentation says
 
 # Update the deployment docs with the new environment variables
+
+# Improve test coverage for the helpers module to above 90%

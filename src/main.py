@@ -120,3 +120,5 @@
 # Update the changelog with the fixes included in this release
 
 # Correct the comparison that was using the wrong operator
+
+# Fix issue where empty input was not validated before passing to the parser
