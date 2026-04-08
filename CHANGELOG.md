@@ -247,3 +247,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-04-06
 - Improve the default config so it works out of the box for dev
+
+## 2026-04-08
+- Add integration test that covers the full flow from request to response

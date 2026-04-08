@@ -110,3 +110,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Improve the error recovery when the database connection is lost

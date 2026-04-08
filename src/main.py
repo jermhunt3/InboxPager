@@ -118,3 +118,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Update the changelog with the fixes included in this release
+
+# Correct the comparison that was using the wrong operator
