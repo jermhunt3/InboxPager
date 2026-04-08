@@ -551,3 +551,5 @@ In Portuguese initially by Hanelore.
 - Simplify the dependency injection so it's easier to mock in tests
 
 - Update documentation to reflect the new API and usage examples
+
+- Correct typo in the error message shown when validation fails

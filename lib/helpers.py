@@ -104,3 +104,5 @@
 # Clean up debug print statements before the release
 
 # Improve performance by caching the result of the expensive lookup
+
+# Remove redundant check that was already covered by the validator
