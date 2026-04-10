@@ -253,3 +253,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-04-10
 - Remove redundant check that was already covered by the validator
+
+## 2026-04-10
+- Add a note in the README about the breaking change in 2.0
