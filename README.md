@@ -555,3 +555,5 @@ In Portuguese initially by Hanelore.
 - Correct typo in the error message shown when validation fails
 
 - Adjust default timeout value to prevent premature connection drops
+
+- Implement fallback to default value when config key is missing
