@@ -250,3 +250,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-04-08
 - Add integration test that covers the full flow from request to response
+
+## 2026-04-10
+- Remove redundant check that was already covered by the validator

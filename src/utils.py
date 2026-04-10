@@ -116,3 +116,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Add a note in the README about the breaking change in 2.0
