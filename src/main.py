@@ -124,3 +124,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Update README with installation steps and environment variable documentation
+
+# Correct typo in the error message shown when validation fails
