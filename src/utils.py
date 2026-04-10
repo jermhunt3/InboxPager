@@ -112,3 +112,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Improve the error recovery when the database connection is lost
+
+# Add a comment explaining why we disable the linter on this line

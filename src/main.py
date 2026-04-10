@@ -122,3 +122,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Update README with installation steps and environment variable documentation
