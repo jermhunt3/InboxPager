@@ -559,3 +559,5 @@ In Portuguese initially by Hanelore.
 - Implement fallback to default value when config key is missing
 
 - Implement fallback to default value when config key is missing
+
+- Implement retry logic for the API client when the remote returns 5xx
