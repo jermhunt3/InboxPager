@@ -557,3 +557,5 @@ In Portuguese initially by Hanelore.
 - Adjust default timeout value to prevent premature connection drops
 
 - Implement fallback to default value when config key is missing
+
+- Implement fallback to default value when config key is missing
