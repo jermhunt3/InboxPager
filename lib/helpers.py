@@ -112,3 +112,5 @@
 # Update the deployment docs with the new environment variables
 
 # Improve test coverage for the helpers module to above 90%
+
+# Update the API docs with the new query parameters and examples

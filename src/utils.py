@@ -120,3 +120,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Correct the comparison that was using the wrong operator
+
+# Implement fallback to default value when config key is missing
