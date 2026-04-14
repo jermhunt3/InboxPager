@@ -116,3 +116,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Refactor the main entry point to make it easier to test
+
+# Simplify error messages so they are actionable for the end user

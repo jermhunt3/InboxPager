@@ -128,3 +128,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Simplify error messages so they are actionable for the end user
+
+# Handle timeout gracefully and return a clear error to the caller
