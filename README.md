@@ -563,3 +563,5 @@ In Portuguese initially by Hanelore.
 - Implement retry logic for the API client when the remote returns 5xx
 
 - Refactor the main entry point to make it easier to test
+
+- Update the changelog with the fixes included in this release
