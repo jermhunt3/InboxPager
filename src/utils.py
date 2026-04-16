@@ -122,3 +122,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Implement fallback to default value when config key is missing
+
+# Remove the temporary debug endpoint before the release
