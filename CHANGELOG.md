@@ -256,3 +256,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-04-10
 - Add a note in the README about the breaking change in 2.0
+
+## 2026-04-20
+- Correct the docstring to match the actual behavior of the function
