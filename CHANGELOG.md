@@ -262,3 +262,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-04-22
 - Bump the version and tag the release in the repo
+
+## 2026-04-22
+- Improve the startup time by lazy-loading the heavy modules

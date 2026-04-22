@@ -120,3 +120,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Bump dependency to get the security fix for the reported CVE
