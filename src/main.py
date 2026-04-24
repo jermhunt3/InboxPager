@@ -130,3 +130,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
