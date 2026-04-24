@@ -126,3 +126,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Support both YAML and JSON config formats for flexibility
+
+# Remove the unused parameter that was left from an old refactor
