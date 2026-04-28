@@ -130,3 +130,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Implement request ID propagation for better tracing across services
+
+# Refactor the data layer to separate read and write paths
