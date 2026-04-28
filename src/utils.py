@@ -128,3 +128,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Remove the unused parameter that was left from an old refactor
+
+# Correct the default path used when no config file is specified
