@@ -126,3 +126,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Support custom headers in the client for API key or auth tokens
+
+# Bump the version and tag the release in the repo

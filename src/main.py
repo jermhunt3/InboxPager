@@ -132,3 +132,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Clean up the commented-out code that was left from debugging
