@@ -268,3 +268,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-04-28
 - Bump the version and tag the release in the repo
+
+## 2026-04-28
+- Correct typo in the error message shown when validation fails
