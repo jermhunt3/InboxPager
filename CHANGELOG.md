@@ -265,3 +265,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-04-22
 - Improve the startup time by lazy-loading the heavy modules
+
+## 2026-04-28
+- Bump the version and tag the release in the repo

@@ -120,3 +120,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Simplify the main loop by extracting request handling into a dedicated function

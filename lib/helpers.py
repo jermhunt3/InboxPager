@@ -128,3 +128,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Bump the version and tag the release in the repo
+
+# Simplify the CLI by merging the two similar subcommands into one
