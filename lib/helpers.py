@@ -130,3 +130,5 @@
 # Bump the version and tag the release in the repo
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Refactor exports so the public API is clearer and easier to use
