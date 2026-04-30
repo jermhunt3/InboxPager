@@ -122,3 +122,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Add integration tests for the new export endpoint

@@ -567,3 +567,5 @@ In Portuguese initially by Hanelore.
 - Update the changelog with the fixes included in this release
 
 - Update README with installation steps and environment variable documentation
+
+- Refactor the client to use async context manager for the session
