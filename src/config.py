@@ -124,3 +124,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Add integration tests for the new export endpoint
+
+# Bump dependency to get the security fix for the reported CVE

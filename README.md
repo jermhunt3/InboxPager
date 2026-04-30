@@ -569,3 +569,5 @@ In Portuguese initially by Hanelore.
 - Update README with installation steps and environment variable documentation
 
 - Refactor the client to use async context manager for the session
+
+- Add proper error handling for invalid config so the app doesn't crash on startup

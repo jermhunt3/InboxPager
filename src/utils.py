@@ -130,3 +130,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Correct the default path used when no config file is specified
+
+# Improve the startup time by lazy-loading the heavy modules
