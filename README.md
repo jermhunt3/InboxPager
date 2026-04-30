@@ -571,3 +571,5 @@ In Portuguese initially by Hanelore.
 - Refactor the client to use async context manager for the session
 
 - Add proper error handling for invalid config so the app doesn't crash on startup
+
+- Handle missing optional field in the response without raising
