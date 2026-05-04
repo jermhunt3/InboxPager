@@ -134,3 +134,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Refactor the data layer to separate read and write paths
+
+# Support custom headers in the client for API key or auth tokens
