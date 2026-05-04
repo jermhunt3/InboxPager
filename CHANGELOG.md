@@ -271,3 +271,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-04-28
 - Correct typo in the error message shown when validation fails
+
+## 2026-05-04
+- Implement basic rate limiting to avoid overwhelming the downstream service
