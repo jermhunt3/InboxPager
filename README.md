@@ -575,3 +575,5 @@ In Portuguese initially by Hanelore.
 - Handle missing optional field in the response without raising
 
 - Improve the default config so it works out of the box for dev
+
+- Update the API docs with the new query parameters and examples

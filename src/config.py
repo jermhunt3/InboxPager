@@ -128,3 +128,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Fix issue where empty input was not validated before passing to the parser
