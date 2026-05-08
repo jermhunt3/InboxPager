@@ -138,3 +138,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Update the deployment docs with the new environment variables
+
+# Adjust default timeout value to prevent premature connection drops
