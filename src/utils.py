@@ -134,3 +134,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Add a small delay between retries to avoid thundering herd

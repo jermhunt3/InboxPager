@@ -274,3 +274,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-05-04
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+## 2026-05-08
+- Bump minimum Python version to 3.10 and update type hints accordingly
