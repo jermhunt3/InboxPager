@@ -132,3 +132,5 @@
 # Correct the default path used when no config file is specified
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Remove obsolete workaround now that the upstream bug is fixed

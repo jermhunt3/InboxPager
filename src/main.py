@@ -136,3 +136,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Update the deployment docs with the new environment variables
