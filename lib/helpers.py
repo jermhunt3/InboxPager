@@ -138,3 +138,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Fix the test that was flaky due to reliance on system time
+
+# Support config reload without restart via SIGHUP or file watch
