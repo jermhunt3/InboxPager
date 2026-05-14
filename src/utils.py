@@ -136,3 +136,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Add a small delay between retries to avoid thundering herd
+
+# Add a smoke test that runs in CI to catch obvious regressions
