@@ -140,3 +140,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Remove the feature flag now that the feature is fully rolled out
