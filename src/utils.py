@@ -138,3 +138,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Adjust the batch size to reduce memory usage on large inputs
