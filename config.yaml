@@ -146,3 +146,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Refactor the client to use async context manager for the session
+
+# Update the contributing guide with the new review process
