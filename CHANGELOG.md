@@ -283,3 +283,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-05-18
 - Implement a simple metrics endpoint for Prometheus scraping
+
+## 2026-05-18
+- Correct the comparison that was using the wrong operator
