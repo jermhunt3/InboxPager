@@ -280,3 +280,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-05-14
 - Improve logging so we can trace requests through the pipeline in production
+
+## 2026-05-18
+- Implement a simple metrics endpoint for Prometheus scraping
