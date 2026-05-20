@@ -286,3 +286,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-05-18
 - Correct the comparison that was using the wrong operator
+
+## 2026-05-20
+- Remove the experimental feature that didn't make it into the release

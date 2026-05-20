@@ -142,3 +142,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Correct the comparison that was using the wrong operator
+
+# Clean up the deprecated alias and point callers to the new name
