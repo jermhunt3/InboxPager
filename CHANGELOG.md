@@ -289,3 +289,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-05-20
 - Remove the experimental feature that didn't make it into the release
+
+## 2026-05-20
+- Refactor config loading into a separate module for better testability
