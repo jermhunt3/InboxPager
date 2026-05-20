@@ -144,3 +144,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Handle missing optional field in the response without raising

@@ -292,3 +292,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-05-20
 - Refactor config loading into a separate module for better testability
+
+## 2026-05-20
+- Correct typo in the error message shown when validation fails
