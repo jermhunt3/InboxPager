@@ -132,3 +132,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Simplify error messages so they are actionable for the end user

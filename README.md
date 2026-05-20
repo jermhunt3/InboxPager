@@ -579,3 +579,5 @@ In Portuguese initially by Hanelore.
 - Update the API docs with the new query parameters and examples
 
 - Handle edge case when the response body is empty but status is 200
+
+- Simplify the dependency injection so it's easier to mock in tests
