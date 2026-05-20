@@ -295,3 +295,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-05-20
 - Correct typo in the error message shown when validation fails
+
+## 2026-05-20
+- Bump the tool version and update the pre-commit hook config
