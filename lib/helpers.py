@@ -142,3 +142,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Fix the encoding issue when reading config files with non-ASCII

@@ -142,3 +142,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Bump the CI image to use the latest stable runner version
+
+# Fix the encoding issue when reading config files with non-ASCII
