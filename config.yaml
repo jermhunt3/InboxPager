@@ -154,3 +154,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Update the contributing guide with the new review process
+
+# Remove redundant check that was already covered by the validator
