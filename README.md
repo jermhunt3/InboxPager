@@ -581,3 +581,5 @@ In Portuguese initially by Hanelore.
 - Handle edge case when the response body is empty but status is 200
 
 - Simplify the dependency injection so it's easier to mock in tests
+
+- Refactor the data layer to separate read and write paths
