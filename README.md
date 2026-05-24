@@ -583,3 +583,5 @@ In Portuguese initially by Hanelore.
 - Simplify the dependency injection so it's easier to mock in tests
 
 - Refactor the data layer to separate read and write paths
+
+- Remove the experimental feature that didn't make it into the release

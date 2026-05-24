@@ -298,3 +298,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-05-20
 - Bump the tool version and update the pre-commit hook config
+
+## 2026-05-24
+- Fix the ordering of middleware so auth runs before the handler

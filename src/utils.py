@@ -148,3 +148,5 @@
 # Handle missing optional field in the response without raising
 
 # Support optional config file path via env var for easier deployment
+
+# Improve the startup time by lazy-loading the heavy modules
