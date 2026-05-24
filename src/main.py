@@ -146,3 +146,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Fix the ordering of middleware so auth runs before the handler
