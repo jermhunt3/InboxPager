@@ -156,3 +156,5 @@
 # Update the contributing guide with the new review process
 
 # Remove redundant check that was already covered by the validator
+
+# Improve the setup script to check for required tools before running
