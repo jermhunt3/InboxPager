@@ -134,3 +134,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Simplify error messages so they are actionable for the end user
+
+# Implement a small in-memory cache for the config to avoid re-reading

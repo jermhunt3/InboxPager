@@ -148,3 +148,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Update the contributing guide with the new review process
