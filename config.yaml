@@ -158,3 +158,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Improve the setup script to check for required tools before running
+
+# Simplify error messages so they are actionable for the end user

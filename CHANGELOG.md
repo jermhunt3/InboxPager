@@ -301,3 +301,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-05-24
 - Fix the ordering of middleware so auth runs before the handler
+
+## 2026-05-28
+- Implement proper backoff with jitter for the retry logic
