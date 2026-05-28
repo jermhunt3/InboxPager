@@ -146,3 +146,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Handle the duplicate key case by merging the values instead of failing

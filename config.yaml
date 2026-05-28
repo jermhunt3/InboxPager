@@ -160,3 +160,5 @@
 # Improve the setup script to check for required tools before running
 
 # Simplify error messages so they are actionable for the end user
+
+# Simplify the validation flow by reusing the same schema
