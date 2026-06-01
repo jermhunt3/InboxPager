@@ -585,3 +585,5 @@ In Portuguese initially by Hanelore.
 - Refactor the data layer to separate read and write paths
 
 - Remove the experimental feature that didn't make it into the release
+
+- Simplify the validation flow by reusing the same schema
