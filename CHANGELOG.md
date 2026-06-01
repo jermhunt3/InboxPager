@@ -304,3 +304,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-05-28
 - Implement proper backoff with jitter for the retry logic
+
+## 2026-06-01
+- Handle connection reset by the peer without crashing the worker
