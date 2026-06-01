@@ -589,3 +589,5 @@ In Portuguese initially by Hanelore.
 - Simplify the validation flow by reusing the same schema
 
 - Support passing secrets via a separate file for security
+
+- Clean up the test fixtures and move shared data to a single file
