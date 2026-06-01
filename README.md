@@ -587,3 +587,5 @@ In Portuguese initially by Hanelore.
 - Remove the experimental feature that didn't make it into the release
 
 - Simplify the validation flow by reusing the same schema
+
+- Support passing secrets via a separate file for security
