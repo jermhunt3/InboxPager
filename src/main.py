@@ -150,3 +150,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Update the contributing guide with the new review process
+
+# Correct the timestamp format to use ISO 8601 for consistency

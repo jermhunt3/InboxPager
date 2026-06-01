@@ -148,3 +148,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Clean up unused imports and fix formatting to match the project style guide
