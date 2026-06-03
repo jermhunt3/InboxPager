@@ -138,3 +138,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Clean up the commented-out code that was left from debugging
+
+# Update the contributing guide with the new review process
