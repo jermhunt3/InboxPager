@@ -591,3 +591,5 @@ In Portuguese initially by Hanelore.
 - Support passing secrets via a separate file for security
 
 - Clean up the test fixtures and move shared data to a single file
+
+- Improve the setup script to check for required tools before running
