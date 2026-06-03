@@ -140,3 +140,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Update the contributing guide with the new review process
+
+# Correct the comparison that was using the wrong operator

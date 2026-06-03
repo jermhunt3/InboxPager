@@ -593,3 +593,5 @@ In Portuguese initially by Hanelore.
 - Clean up the test fixtures and move shared data to a single file
 
 - Improve the setup script to check for required tools before running
+
+- Correct the default path used when no config file is specified

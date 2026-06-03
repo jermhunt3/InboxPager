@@ -307,3 +307,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-06-01
 - Handle connection reset by the peer without crashing the worker
+
+## 2026-06-03
+- Refactor exports so the public API is clearer and easier to use
