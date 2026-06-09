@@ -310,3 +310,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-06-03
 - Refactor exports so the public API is clearer and easier to use
+
+## 2026-06-09
+- Fix the test that was flaky due to reliance on system time
