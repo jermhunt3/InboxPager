@@ -152,3 +152,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Adjust the default concurrency limit based on load test results
+
+# Support passing secrets via a separate file for security
