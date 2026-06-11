@@ -313,3 +313,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-06-09
 - Fix the test that was flaky due to reliance on system time
+
+## 2026-06-11
+- Support environment-specific overrides via separate config files
