@@ -154,3 +154,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Support passing secrets via a separate file for security
+
+# Handle the case when the external service returns an empty list

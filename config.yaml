@@ -168,3 +168,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Simplify the dependency injection so it's easier to mock in tests
