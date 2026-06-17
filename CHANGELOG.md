@@ -319,3 +319,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-06-17
 - Handle edge case when the response body is empty but status is 200
+
+## 2026-06-17
+- Add a note in the README about the breaking change in 2.0
