@@ -146,3 +146,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Correct the default value for the feature flag in production
+
+# Update the example config with all available options and comments
