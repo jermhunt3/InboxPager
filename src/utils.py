@@ -158,3 +158,5 @@
 # Handle the case when the external service returns an empty list
 
 # Correct the logic that determined whether to use cache or not
+
+# Update dependencies and resolve compatibility warning from pytest

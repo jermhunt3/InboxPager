@@ -597,3 +597,5 @@ In Portuguese initially by Hanelore.
 - Correct the default path used when no config file is specified
 
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+- Refactor error handling to use a custom exception hierarchy
