@@ -156,3 +156,5 @@
 # Support passing secrets via a separate file for security
 
 # Handle the case when the external service returns an empty list
+
+# Correct the logic that determined whether to use cache or not

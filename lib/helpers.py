@@ -156,3 +156,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Refactor the main entry point to make it easier to test

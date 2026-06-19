@@ -595,3 +595,5 @@ In Portuguese initially by Hanelore.
 - Improve the setup script to check for required tools before running
 
 - Correct the default path used when no config file is specified
+
+- Fix incorrect type hint that was causing mypy to fail in CI
