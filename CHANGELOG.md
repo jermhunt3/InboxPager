@@ -322,3 +322,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-06-17
 - Add a note in the README about the breaking change in 2.0
+
+## 2026-06-19
+- Fix race condition in the cache that could return stale data under load
