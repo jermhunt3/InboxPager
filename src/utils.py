@@ -160,3 +160,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Remove the deprecated wrapper and use the library API directly
