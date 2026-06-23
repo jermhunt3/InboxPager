@@ -599,3 +599,5 @@ In Portuguese initially by Hanelore.
 - Fix incorrect type hint that was causing mypy to fail in CI
 
 - Refactor error handling to use a custom exception hierarchy
+
+- Refactor the helper to accept an optional callback for progress
