@@ -328,3 +328,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-06-23
 - Add integration test that covers the full flow from request to response
+
+## 2026-06-23
+- Fix the ordering of middleware so auth runs before the handler
