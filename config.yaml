@@ -174,3 +174,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Bump the CI image to use the latest stable runner version

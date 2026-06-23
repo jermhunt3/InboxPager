@@ -325,3 +325,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-06-19
 - Fix race condition in the cache that could return stale data under load
+
+## 2026-06-23
+- Add integration test that covers the full flow from request to response
