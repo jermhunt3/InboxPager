@@ -162,3 +162,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Refactor error handling to use a custom exception hierarchy
