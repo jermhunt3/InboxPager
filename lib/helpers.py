@@ -162,3 +162,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Support both relative and absolute paths for the config file
+
+# Handle missing optional field in the response without raising
