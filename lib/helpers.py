@@ -160,3 +160,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Add a note in the README about the breaking change in 2.0
+
+# Support both relative and absolute paths for the config file

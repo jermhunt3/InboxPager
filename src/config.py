@@ -148,3 +148,5 @@
 # Correct the default value for the feature flag in production
 
 # Update the example config with all available options and comments
+
+# Clean up unused imports and fix formatting to match the project style guide
