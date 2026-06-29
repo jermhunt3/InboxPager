@@ -331,3 +331,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-06-23
 - Fix the ordering of middleware so auth runs before the handler
+
+## 2026-06-29
+- Bump dependency to get the security fix for the reported CVE
