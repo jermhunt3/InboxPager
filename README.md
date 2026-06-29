@@ -601,3 +601,5 @@ In Portuguese initially by Hanelore.
 - Refactor error handling to use a custom exception hierarchy
 
 - Refactor the helper to accept an optional callback for progress
+
+- Support config reload without restart via SIGHUP or file watch
