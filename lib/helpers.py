@@ -164,3 +164,5 @@
 # Support both relative and absolute paths for the config file
 
 # Handle missing optional field in the response without raising
+
+# Fix incorrect type hint that was causing mypy to fail in CI
