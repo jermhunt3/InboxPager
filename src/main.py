@@ -156,3 +156,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Update the license file and add the new third-party notices
+
+# Clean up the formatting and run the linter on the changed files

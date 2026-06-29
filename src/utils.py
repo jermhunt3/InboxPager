@@ -166,3 +166,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Correct typo in the error message shown when validation fails
+
+# Handle the partial write case and retry the remaining bytes
