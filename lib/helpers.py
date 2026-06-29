@@ -166,3 +166,5 @@
 # Handle missing optional field in the response without raising
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Refactor the main entry point to make it easier to test

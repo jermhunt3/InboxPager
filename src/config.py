@@ -152,3 +152,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Add a unit test for the edge case when the list is empty
+
+# Refactor exports so the public API is clearer and easier to use
