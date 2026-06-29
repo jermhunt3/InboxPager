@@ -168,3 +168,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Handle the partial write case and retry the remaining bytes
+
+# Implement a simple health check endpoint for the load balancer
