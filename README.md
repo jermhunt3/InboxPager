@@ -605,3 +605,5 @@ In Portuguese initially by Hanelore.
 - Support config reload without restart via SIGHUP or file watch
 
 - Correct the docstring to match the actual behavior of the function
+
+- Fix the ordering of middleware so auth runs before the handler

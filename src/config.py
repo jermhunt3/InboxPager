@@ -156,3 +156,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Adjust log level for noisy messages that were filling the logs

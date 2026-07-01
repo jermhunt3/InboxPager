@@ -184,3 +184,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Correct typo in the error message shown when validation fails
