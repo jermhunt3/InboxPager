@@ -334,3 +334,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-06-29
 - Bump dependency to get the security fix for the reported CVE
+
+## 2026-07-01
+- Bump dependency to get the security fix for the reported CVE
