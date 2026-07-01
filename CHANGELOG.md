@@ -337,3 +337,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-01
 - Bump dependency to get the security fix for the reported CVE
+
+## 2026-07-01
+- Correct typo in the error message shown when validation fails
