@@ -170,3 +170,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Implement a simple health check endpoint for the load balancer
+
+# Improve the setup script to check for required tools before running

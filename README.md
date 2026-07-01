@@ -603,3 +603,5 @@ In Portuguese initially by Hanelore.
 - Refactor the helper to accept an optional callback for progress
 
 - Support config reload without restart via SIGHUP or file watch
+
+- Correct the docstring to match the actual behavior of the function
