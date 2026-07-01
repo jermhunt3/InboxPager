@@ -340,3 +340,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-01
 - Correct typo in the error message shown when validation fails
+
+## 2026-07-01
+- Improve performance by caching the result of the expensive lookup
