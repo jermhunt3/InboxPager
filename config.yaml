@@ -182,3 +182,5 @@
 # Correct the default path used when no config file is specified
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Implement a simple metrics endpoint for Prometheus scraping
