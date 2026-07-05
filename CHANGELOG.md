@@ -346,3 +346,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-05
 - Support optional config file path via env var for easier deployment
+
+## 2026-07-05
+- Correct the comparison that was using the wrong operator
