@@ -158,3 +158,5 @@
 # Update the license file and add the new third-party notices
 
 # Clean up the formatting and run the linter on the changed files
+
+# Improve logging so we can trace requests through the pipeline in production
