@@ -607,3 +607,5 @@ In Portuguese initially by Hanelore.
 - Correct the docstring to match the actual behavior of the function
 
 - Fix the ordering of middleware so auth runs before the handler
+
+- Fix bug where the parser would hang on malformed input

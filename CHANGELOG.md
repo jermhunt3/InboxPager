@@ -343,3 +343,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-01
 - Improve performance by caching the result of the expensive lookup
+
+## 2026-07-05
+- Support optional config file path via env var for easier deployment
