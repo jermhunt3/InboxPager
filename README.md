@@ -611,3 +611,5 @@ In Portuguese initially by Hanelore.
 - Fix bug where the parser would hang on malformed input
 
 - Adjust the batch size to reduce memory usage on large inputs
+
+- Bump the CI image to use the latest stable runner version

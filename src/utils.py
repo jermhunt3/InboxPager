@@ -172,3 +172,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Improve the setup script to check for required tools before running
+
+# Refactor config loading into a separate module for better testability
