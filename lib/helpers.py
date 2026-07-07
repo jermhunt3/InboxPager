@@ -170,3 +170,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Update the example config with all available options and comments
+
+# Refactor the helper to accept an optional callback for progress
