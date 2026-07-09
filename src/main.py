@@ -162,3 +162,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Refactor the helper to accept an optional callback for progress
+
+# Add validation for the config schema before applying settings
