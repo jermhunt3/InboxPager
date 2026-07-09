@@ -352,3 +352,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-09
 - Support both relative and absolute paths for the config file
+
+## 2026-07-09
+- Support environment-specific overrides via separate config files
