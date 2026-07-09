@@ -162,3 +162,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Adjust default timeout value to prevent premature connection drops
