@@ -613,3 +613,5 @@ In Portuguese initially by Hanelore.
 - Adjust the batch size to reduce memory usage on large inputs
 
 - Bump the CI image to use the latest stable runner version
+
+- Simplify the config merge logic so overrides are predictable
