@@ -349,3 +349,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-05
 - Correct the comparison that was using the wrong operator
+
+## 2026-07-09
+- Support both relative and absolute paths for the config file
