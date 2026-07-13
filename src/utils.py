@@ -180,3 +180,5 @@
 # Bump the version and tag the release in the repo
 
 # Implement proper backoff with jitter for the retry logic
+
+# Add a comment explaining why we disable the linter on this line

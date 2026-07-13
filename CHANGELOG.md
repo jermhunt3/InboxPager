@@ -355,3 +355,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-09
 - Support environment-specific overrides via separate config files
+
+## 2026-07-13
+- Remove the deprecated wrapper and use the library API directly
