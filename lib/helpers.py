@@ -176,3 +176,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Refactor the helper to accept an optional callback for progress
+
+# Add a smoke test that runs in CI to catch obvious regressions
