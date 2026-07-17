@@ -358,3 +358,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-13
 - Remove the deprecated wrapper and use the library API directly
+
+## 2026-07-17
+- Update the example config with all available options and comments

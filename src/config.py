@@ -168,3 +168,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Fix the test that was flaky due to reliance on system time
+
+# Clean up unused imports and fix formatting to match the project style guide
