@@ -168,3 +168,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Support config reload without restart via SIGHUP or file watch

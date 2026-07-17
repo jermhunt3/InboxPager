@@ -198,3 +198,5 @@
 # Add validation for the config schema before applying settings
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Adjust timeout and retry settings based on production observations
