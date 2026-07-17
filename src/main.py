@@ -166,3 +166,5 @@
 # Add validation for the config schema before applying settings
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Simplify the build script by using the same steps for dev and prod
