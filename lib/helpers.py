@@ -180,3 +180,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Improve test coverage for the helpers module to above 90%
+
+# Implement a simple health check endpoint for the load balancer
