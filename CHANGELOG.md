@@ -361,3 +361,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-17
 - Update the example config with all available options and comments
+
+## 2026-07-19
+- Handle timeout gracefully and return a clear error to the caller
