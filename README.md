@@ -615,3 +615,5 @@ In Portuguese initially by Hanelore.
 - Bump the CI image to use the latest stable runner version
 
 - Simplify the config merge logic so overrides are predictable
+
+- Remove the unused parameter that was left from an old refactor

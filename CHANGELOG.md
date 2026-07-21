@@ -364,3 +364,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-19
 - Handle timeout gracefully and return a clear error to the caller
+
+## 2026-07-21
+- Clean up the TODO comments that were already addressed

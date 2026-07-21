@@ -184,3 +184,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Remove the experimental feature that didn't make it into the release
