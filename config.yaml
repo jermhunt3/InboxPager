@@ -202,3 +202,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Handle connection reset by the peer without crashing the worker
+
+# Support both YAML and JSON config formats for flexibility
