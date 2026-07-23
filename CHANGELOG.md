@@ -367,3 +367,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-21
 - Clean up the TODO comments that were already addressed
+
+## 2026-07-23
+- Refactor the helper to accept an optional callback for progress
