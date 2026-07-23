@@ -170,3 +170,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Correct the default value for the feature flag in production

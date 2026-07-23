@@ -370,3 +370,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-23
 - Refactor the helper to accept an optional callback for progress
+
+## 2026-07-23
+- Add a note in the README about the breaking change in 2.0

@@ -617,3 +617,5 @@ In Portuguese initially by Hanelore.
 - Simplify the config merge logic so overrides are predictable
 
 - Remove the unused parameter that was left from an old refactor
+
+- Improve test coverage for the helpers module to above 90%
