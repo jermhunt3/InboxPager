@@ -373,3 +373,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-23
 - Add a note in the README about the breaking change in 2.0
+
+## 2026-07-23
+- Improve the setup script to check for required tools before running
