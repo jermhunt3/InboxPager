@@ -188,3 +188,5 @@
 # Update the example config with all available options and comments
 
 # Clean up leftover code from the previous implementation
+
+# Fix incorrect type hint that was causing mypy to fail in CI

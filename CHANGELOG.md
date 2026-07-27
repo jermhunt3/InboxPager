@@ -379,3 +379,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-27
 - Support passing options through the config file as well as CLI
+
+## 2026-07-27
+- Clean up the formatting and run the linter on the changed files
