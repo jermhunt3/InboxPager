@@ -184,3 +184,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Implement proper backoff with jitter for the retry logic
+
+# Update the example config with all available options and comments
