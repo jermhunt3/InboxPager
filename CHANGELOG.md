@@ -382,3 +382,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-27
 - Clean up the formatting and run the linter on the changed files
+
+## 2026-07-27
+- Adjust log level for noisy messages that were filling the logs
