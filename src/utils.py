@@ -192,3 +192,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Remove the temporary debug endpoint before the release
+
+# Fix the encoding issue when reading config files with non-ASCII
