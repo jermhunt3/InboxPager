@@ -376,3 +376,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-23
 - Improve the setup script to check for required tools before running
+
+## 2026-07-27
+- Support passing options through the config file as well as CLI

@@ -186,3 +186,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Update the example config with all available options and comments
+
+# Clean up leftover code from the previous implementation
