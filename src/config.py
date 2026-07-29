@@ -174,3 +174,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Implement basic rate limiting to avoid overwhelming the downstream service

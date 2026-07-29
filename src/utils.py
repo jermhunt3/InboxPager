@@ -194,3 +194,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Refactor the main entry point to make it easier to test
