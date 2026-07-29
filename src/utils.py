@@ -196,3 +196,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Refactor the main entry point to make it easier to test
+
+# Update the deployment docs with the new environment variables

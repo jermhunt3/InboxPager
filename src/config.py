@@ -176,3 +176,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Update the API docs with the new query parameters and examples
