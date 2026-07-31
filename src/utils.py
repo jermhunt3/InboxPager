@@ -198,3 +198,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Update the deployment docs with the new environment variables
+
+# Handle missing optional field in the response without raising
