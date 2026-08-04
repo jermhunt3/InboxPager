@@ -619,3 +619,5 @@ In Portuguese initially by Hanelore.
 - Remove the unused parameter that was left from an old refactor
 
 - Improve test coverage for the helpers module to above 90%
+
+- Bump the version and tag the release in the repo
