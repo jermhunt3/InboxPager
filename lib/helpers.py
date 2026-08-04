@@ -192,3 +192,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Update the changelog with the fixes included in this release
+
+# Add integration tests for the new export endpoint
