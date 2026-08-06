@@ -176,3 +176,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Clean up debug print statements before the release
+
+# Refactor the helper to accept an optional callback for progress

@@ -196,3 +196,5 @@
 # Add integration tests for the new export endpoint
 
 # Refactor utils to use a single source of truth for default values
+
+# Update the license file and add the new third-party notices
