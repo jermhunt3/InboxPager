@@ -385,3 +385,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-07-27
 - Adjust log level for noisy messages that were filling the logs
+
+## 2026-08-06
+- Add a small delay between retries to avoid thundering herd
