@@ -198,3 +198,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Update the license file and add the new third-party notices
+
+# Handle the case when the config file exists but is not readable
