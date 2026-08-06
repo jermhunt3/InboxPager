@@ -621,3 +621,5 @@ In Portuguese initially by Hanelore.
 - Improve test coverage for the helpers module to above 90%
 
 - Bump the version and tag the release in the repo
+
+- Clean up unused imports and fix formatting to match the project style guide
