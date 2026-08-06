@@ -206,3 +206,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Handle the case when the config file exists but is not readable
+
+# Fix issue where empty input was not validated before passing to the parser
