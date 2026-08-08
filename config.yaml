@@ -208,3 +208,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Update the API docs with the new query parameters and examples
