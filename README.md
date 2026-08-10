@@ -623,3 +623,5 @@ In Portuguese initially by Hanelore.
 - Bump the version and tag the release in the repo
 
 - Clean up unused imports and fix formatting to match the project style guide
+
+- Improve error message when the required env var is not set

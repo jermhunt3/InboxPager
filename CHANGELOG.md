@@ -388,3 +388,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-08-06
 - Add a small delay between retries to avoid thundering herd
+
+## 2026-08-10
+- Implement a simple metrics endpoint for Prometheus scraping
