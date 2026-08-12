@@ -186,3 +186,5 @@
 # Update the deployment docs with the new environment variables
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Bump dependency to get the security fix for the reported CVE
