@@ -625,3 +625,5 @@ In Portuguese initially by Hanelore.
 - Clean up unused imports and fix formatting to match the project style guide
 
 - Improve error message when the required env var is not set
+
+- Support both relative and absolute paths for the config file
