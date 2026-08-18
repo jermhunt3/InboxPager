@@ -190,3 +190,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Remove the unused parameter that was left from an old refactor

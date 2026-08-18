@@ -391,3 +391,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-08-10
 - Implement a simple metrics endpoint for Prometheus scraping
+
+## 2026-08-18
+- Adjust the default concurrency limit based on load test results
