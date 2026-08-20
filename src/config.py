@@ -194,3 +194,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Handle the case when the external service returns an empty list
+
+# Add a note in the README about the breaking change in 2.0

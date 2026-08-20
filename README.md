@@ -631,3 +631,5 @@ In Portuguese initially by Hanelore.
 - Correct the default path used when no config file is specified
 
 - Remove the temporary debug endpoint before the release
+
+- Improve error message when the required env var is not set

@@ -214,3 +214,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Support both YAML and JSON config formats for flexibility
+
+# Simplify the validation flow by reusing the same schema
