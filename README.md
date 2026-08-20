@@ -629,3 +629,5 @@ In Portuguese initially by Hanelore.
 - Support both relative and absolute paths for the config file
 
 - Correct the default path used when no config file is specified
+
+- Remove the temporary debug endpoint before the release

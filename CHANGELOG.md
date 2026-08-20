@@ -394,3 +394,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-08-18
 - Adjust the default concurrency limit based on load test results
+
+## 2026-08-20
+- Simplify the CLI by merging the two similar subcommands into one
