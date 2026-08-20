@@ -212,3 +212,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Support both YAML and JSON config formats for flexibility
