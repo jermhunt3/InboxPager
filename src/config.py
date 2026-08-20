@@ -192,3 +192,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Remove the unused parameter that was left from an old refactor
+
+# Handle the case when the external service returns an empty list
