@@ -196,3 +196,5 @@
 # Handle the case when the external service returns an empty list
 
 # Add a note in the README about the breaking change in 2.0
+
+# Implement basic rate limiting to avoid overwhelming the downstream service

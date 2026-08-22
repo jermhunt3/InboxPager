@@ -200,3 +200,5 @@
 # Update the license file and add the new third-party notices
 
 # Handle the case when the config file exists but is not readable
+
+# Improve the startup time by lazy-loading the heavy modules
