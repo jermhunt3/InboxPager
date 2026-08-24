@@ -202,3 +202,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Add validation for the config schema before applying settings

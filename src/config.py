@@ -198,3 +198,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Fix the memory leak in the long-running worker process
