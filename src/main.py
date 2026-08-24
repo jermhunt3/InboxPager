@@ -186,3 +186,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Simplify the config validation by using a declarative schema
+
+# Correct the default so it matches what the documentation says
