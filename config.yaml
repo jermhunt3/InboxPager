@@ -212,3 +212,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Handle the partial write case and retry the remaining bytes
+
+# Clean up leftover code from the previous implementation
