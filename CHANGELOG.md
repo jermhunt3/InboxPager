@@ -397,3 +397,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-08-20
 - Simplify the CLI by merging the two similar subcommands into one
+
+## 2026-08-26
+- Remove hardcoded credentials and move to env-based configuration
