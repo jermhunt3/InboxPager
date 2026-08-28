@@ -633,3 +633,5 @@ In Portuguese initially by Hanelore.
 - Remove the temporary debug endpoint before the release
 
 - Improve error message when the required env var is not set
+
+- Refactor config loading into a separate module for better testability
