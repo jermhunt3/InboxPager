@@ -188,3 +188,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Correct the default so it matches what the documentation says
+
+# Adjust log level for noisy messages that were filling the logs

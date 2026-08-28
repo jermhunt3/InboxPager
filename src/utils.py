@@ -218,3 +218,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Refactor config loading into a separate module for better testability
