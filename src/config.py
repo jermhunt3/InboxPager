@@ -200,3 +200,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Fix the memory leak in the long-running worker process
+
+# Support custom headers in the client for API key or auth tokens

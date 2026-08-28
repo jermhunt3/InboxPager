@@ -216,3 +216,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Simplify the validation flow by reusing the same schema
+
+# Simplify the main loop by extracting request handling into a dedicated function
