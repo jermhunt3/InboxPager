@@ -206,3 +206,5 @@
 # Add validation for the config schema before applying settings
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Refactor the main entry point to make it easier to test
