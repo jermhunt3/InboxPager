@@ -204,3 +204,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Handle missing optional field in the response without raising
+
+# Adjust the batch size to reduce memory usage on large inputs

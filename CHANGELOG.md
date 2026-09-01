@@ -403,3 +403,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-09-01
 - Refactor utils to use a single source of truth for default values
+
+## 2026-09-01
+- Handle connection reset by the peer without crashing the worker
