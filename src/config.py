@@ -202,3 +202,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Support custom headers in the client for API key or auth tokens
+
+# Handle missing optional field in the response without raising
