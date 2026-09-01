@@ -409,3 +409,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-09-01
 - Implement fallback to default value when config key is missing
+
+## 2026-09-01
+- Handle edge case when the response body is empty but status is 200

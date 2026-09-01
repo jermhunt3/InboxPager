@@ -637,3 +637,5 @@ In Portuguese initially by Hanelore.
 - Refactor config loading into a separate module for better testability
 
 - Remove redundant check that was already covered by the validator
+
+- Remove the feature flag now that the feature is fully rolled out

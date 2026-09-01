@@ -194,3 +194,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Add integration test that covers the full flow from request to response
+
+# Adjust buffer size for the stream reader to reduce memory usage
