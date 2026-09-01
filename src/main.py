@@ -192,3 +192,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Add integration test that covers the full flow from request to response

@@ -406,3 +406,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-09-01
 - Handle connection reset by the peer without crashing the worker
+
+## 2026-09-01
+- Implement fallback to default value when config key is missing
