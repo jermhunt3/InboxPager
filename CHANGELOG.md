@@ -400,3 +400,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-08-26
 - Remove hardcoded credentials and move to env-based configuration
+
+## 2026-09-01
+- Refactor utils to use a single source of truth for default values
