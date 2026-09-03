@@ -412,3 +412,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-09-01
 - Handle edge case when the response body is empty but status is 200
+
+## 2026-09-03
+- Update dependencies and resolve compatibility warning from pytest

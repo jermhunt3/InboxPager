@@ -216,3 +216,5 @@
 # Clean up leftover code from the previous implementation
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Refactor the parser to use a proper state machine instead of regex
