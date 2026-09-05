@@ -415,3 +415,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-09-03
 - Update dependencies and resolve compatibility warning from pytest
+
+## 2026-09-05
+- Fix the off-by-one error in the date range iterator
