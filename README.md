@@ -639,3 +639,5 @@ In Portuguese initially by Hanelore.
 - Remove redundant check that was already covered by the validator
 
 - Remove the feature flag now that the feature is fully rolled out
+
+- Correct the formula used for calculating the backoff delay
