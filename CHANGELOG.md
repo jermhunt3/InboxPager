@@ -418,3 +418,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-09-05
 - Fix the off-by-one error in the date range iterator
+
+## 2026-09-07
+- Fix the encoding issue when reading config files with non-ASCII

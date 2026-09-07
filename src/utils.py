@@ -222,3 +222,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Support both YAML and JSON config formats for flexibility
+
+# Clean up the formatting and run the linter on the changed files
