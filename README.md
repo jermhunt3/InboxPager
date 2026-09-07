@@ -643,3 +643,5 @@ In Portuguese initially by Hanelore.
 - Correct the formula used for calculating the backoff delay
 
 - Fix the off-by-one error in the date range iterator
+
+- Implement fallback to default value when config key is missing
