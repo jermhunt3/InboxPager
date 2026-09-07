@@ -641,3 +641,5 @@ In Portuguese initially by Hanelore.
 - Remove the feature flag now that the feature is fully rolled out
 
 - Correct the formula used for calculating the backoff delay
+
+- Fix the off-by-one error in the date range iterator
