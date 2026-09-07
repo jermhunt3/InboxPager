@@ -210,3 +210,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Adjust the default concurrency limit based on load test results
+
+# Handle the redirect response and follow it to get the final resource
