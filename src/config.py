@@ -214,3 +214,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Refactor utils to use a single source of truth for default values
+
+# Support passing options through the config file as well as CLI

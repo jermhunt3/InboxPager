@@ -645,3 +645,5 @@ In Portuguese initially by Hanelore.
 - Fix the off-by-one error in the date range iterator
 
 - Implement fallback to default value when config key is missing
+
+- Correct the default so it matches what the documentation says
