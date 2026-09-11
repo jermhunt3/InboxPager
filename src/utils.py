@@ -228,3 +228,5 @@
 # Support environment-specific overrides via separate config files
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Add a smoke test that runs in CI to catch obvious regressions

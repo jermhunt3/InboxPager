@@ -216,3 +216,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Support passing options through the config file as well as CLI
+
+# Clean up leftover code from the previous implementation

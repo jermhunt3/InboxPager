@@ -424,3 +424,6 @@ PGP/MIME, hostname checks.
 
 ## 2026-09-11
 - Clean up the deprecated alias and point callers to the new name
+
+## 2026-09-11
+- Bump the version and tag the release in the repo
