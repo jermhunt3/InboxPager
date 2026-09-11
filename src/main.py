@@ -204,3 +204,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Update the contributing guide with the new review process
