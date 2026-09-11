@@ -647,3 +647,5 @@ In Portuguese initially by Hanelore.
 - Implement fallback to default value when config key is missing
 
 - Correct the default so it matches what the documentation says
+
+- Update the deployment docs with the new environment variables
