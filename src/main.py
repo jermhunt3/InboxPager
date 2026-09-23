@@ -210,3 +210,5 @@
 # Support environment-specific overrides via separate config files
 
 # Support both relative and absolute paths for the config file
+
+# Add validation for the config schema before applying settings
