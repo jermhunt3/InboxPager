@@ -208,3 +208,5 @@
 # Update the contributing guide with the new review process
 
 # Support environment-specific overrides via separate config files
+
+# Support both relative and absolute paths for the config file

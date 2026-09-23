@@ -234,3 +234,5 @@
 # Refactor the client to use async context manager for the session
 
 # Update the example config with all available options and comments
+
+# Remove the experimental feature that didn't make it into the release
