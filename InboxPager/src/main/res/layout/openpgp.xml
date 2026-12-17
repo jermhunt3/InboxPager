@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root_view_openpgp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- fallbackLineSpacing corrects the TextView extra height space issue on API >= 33 -->
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/send_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/color_home_bar_background"
+        android:theme="@style/ThemeOverlay.AppCompat.ActionBar"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+
+        <TextView
+            android:id="@+id/tv_ready"
+            style="@style/action_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginEnd="7sp"
+            android:background="@drawable/btn_green"
+            android:fallbackLineSpacing="false"
+            android:text="@string/open_pgp_ready" />
+
+        <TextView
+            android:id="@+id/tv_reset"
+            style="@style/action_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginEnd="7sp"
+            android:background="@drawable/btn_orange"
+            android:fallbackLineSpacing="false"
+            android:text="@string/open_pgp_reset" />
+
+        <TextView
+            android:id="@+id/tv_start"
+            style="@style/action_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginEnd="7sp"
+            android:background="@drawable/btn_green"
+            android:fallbackLineSpacing="false"
+            android:text="@string/open_pgp_start" />
+
+        <TextView
+            android:id="@+id/openpgp_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:ellipsize="end"
+            android:fallbackLineSpacing="false"
+            android:fontFamily="@font/dottz"
+            android:letterSpacing="0.1"
+            android:maxLines="1"
+            android:paddingTop="4sp"
+            android:shadowColor="@color/color_title"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="3"
+            android:textAppearance="@android:style/TextAppearance.Medium.Inverse"
+            android:textColor="@color/color_title"
+            android:visibility="visible" />
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="10sp">
+
+            <Spinner
+                android:id="@+id/spinner_gpg_action"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:spinnerMode="dropdown"
+                android:dropDownWidth="match_parent"
+                android:popupTheme="@android:style/ThemeOverlay.Material.Light"
+                app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+                android:backgroundTint="@color/color_orange" /> <!-- transparent #00FF0000 -->
+
+            <TextView
+                android:id="@+id/tv_pick_sign_key"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="15sp"
+                android:paddingBottom="15sp"
+                android:text="@string/open_pgp_signing_key_cross" />
+
+            <CheckBox
+                android:id="@+id/cb_sign_to_self"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/open_pgp_encrypt_to_self" />
+
+            <TextView
+                android:id="@+id/tv_recipients_pick"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="15sp"
+                android:text="@string/open_pgp_rcpt_key_cross" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tv_recipients"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="15sp"
+                    android:text="@string/open_pgp_recipients"
+                    android:textAppearance="@android:style/TextAppearance"
+                    android:textColor="@color/color_message_headers" />
+
+                <TextView
+                    android:id="@+id/tv_recipients_count"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="7sp"
+                    android:paddingEnd="7sp" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv_recipients_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="15sp"
+                android:text="@string/open_pgp_message"
+                android:textAppearance="@android:style/TextAppearance"
+                android:textColor="@color/color_message_headers" />
+
+            <TextView
+                android:id="@+id/tv_message"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="5"
+                android:paddingTop="5sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="15sp"
+                android:text="@string/open_pgp_message_encrypted_block"
+                android:textAppearance="@android:style/TextAppearance"
+                android:textColor="@color/color_message_headers" />
+
+            <TextView
+                android:id="@+id/tv_encrypted"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="5"
+                android:paddingTop="5sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="15sp"
+                android:text="@string/open_pgp_message_signature"
+                android:textAppearance="@android:style/TextAppearance"
+                android:textColor="@color/color_message_headers" />
+
+            <TextView
+                android:id="@+id/tv_signature"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="5"
+                android:paddingTop="5sp" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
